@@ -11,10 +11,15 @@
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
 
-  <properties>
+<properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
-  </properties>
+
+    <sonar.projectKey>Sonar-jenkins-new</sonar.projectKey>
+    <sonar.projectName>Sonar-jenkins-new</sonar.projectName>
+    <sonar.host.url>http://localhost:9000</sonar.host.url>
+</properties>
+
 
   <dependencyManagement>
     <dependencies>
@@ -85,6 +90,15 @@
           <version>3.6.1</version>
         </plugin>
       </plugins>
-    </pluginManagement>
+       </pluginManagement>
+
+    <plugins>
+        <plugin>
+            <groupId>org.sonarsource.scanner.maven</groupId>
+            <artifactId>sonar-maven-plugin</artifactId>
+            <version>5.8.0.7211</version>
+        </plugin>
+    </plugins>
+
   </build>
 </project>
