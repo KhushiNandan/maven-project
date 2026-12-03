@@ -15,8 +15,8 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
 
-    <sonar.projectKey>Sonar-jenkins-jay</sonar.projectKey>
-    <sonar.projectName>Sonar-jenkins-jay</sonar.projectName>
+    <sonar.projectKey>Sonar-token-Khushi</sonar.projectKey>
+    <sonar.projectName>Sonar-jenkins-Khushi</sonar.projectName>
     <sonar.host.url>http://localhost:9000</sonar.host.url>
 </properties>
 
